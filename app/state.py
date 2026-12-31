@@ -10,3 +10,5 @@ class IncidentState(TypedDict, total=False):
     validation: str
     approved: bool
     retry_count: int
+    retrieved_context: str
+    sources: list[str]
